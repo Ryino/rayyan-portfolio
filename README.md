@@ -4,10 +4,10 @@ A static site: no build step and no dependencies.
 
 ## Deploy on GitHub Pages
 
-1. Create a public repository named `Ryino.github.io`.
+1. Create a public repository named `rayyan-portfolio`.
 2. Upload everything in this folder to the top level of the repository.
 3. Open Settings, then Pages. Under "Build and deployment", choose "Deploy from a branch", then `main` and `/ (root)`.
-4. After a minute or two the site is live at https://ryino.github.io/.
+4. After a minute or two the site is live at https://ryino.github.io/rayyan-portfolio/.
 
 If you use another address, update the `og:url` and `og:image` lines near the top of `index.html`, or link previews won't show the image.
 

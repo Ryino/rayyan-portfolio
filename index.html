@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rayyan Hassan, data science and AI</title>
+<meta name="claude:search" content="Personal portfolio website for Rayyan Hassan, a data science and AI graduate student in Toronto. Opens on his portrait and what he is looking for. A project workbench with a side index follows, with live demos for scam detection, satellite image PCA, clustering, recommendations and more, then experience and contact links.">
+<meta name="description" content="Rayyan Hassan is finishing an MSc in Data Science and Analytics at Toronto Metropolitan University and is looking for data science and AI roles from August 2027.">
+<meta property="og:title" content="Rayyan Hassan, data science and AI">
+<meta property="og:description" content="A portfolio you can operate: try to beat a scam detector, rebuild a satellite image with PCA, and more.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ryino.github.io/">
+<meta property="og:image" content="https://ryino.github.io/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--deep:#06181f;--panel:#0b242d;--sea:#0a4f5d;--teal:#1f9fb0;--shelf:#7fd6de;--sun:#e0662a;--ink:#0b2027;--soft:#48616a;--mist:#eef4f5;--line:#cfdcdf}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:118%;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4vw,50px)}h3{font-size:clamp(26px,2.7vw,36px)}
+p{margin:0;max-width:64ch}a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+.in{width:100%;max-width:1320px;margin:0 auto;padding-inline:clamp(18px,4vw,48px)}
+.band{padding-block:clamp(64px,8vw,112px)}
+button,input{font:inherit}button{min-height:44px;cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}.dark :focus-visible{outline-color:#fff}
+.dark{background:var(--deep);color:#fff}
+.seg{display:inline-flex;flex-wrap:wrap;gap:6px}
+.seg button{border:1px solid #ffffff59;border-radius:4px;background:none;color:#fff;padding:0 15px;font-weight:600;font-size:15px}
+.seg button:hover{border-color:#fff}.seg button[aria-pressed=true]{background:#fff;border-color:#fff;color:var(--deep)}.seg button:disabled{opacity:.3;cursor:not-allowed}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;margin:0;cursor:pointer;display:block}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--shelf) var(--p,44%),#ffffff40 var(--p,44%))}
+input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:#ffffff40}input[type=range]::-moz-range-progress{height:6px;border-radius:3px;background:var(--shelf)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-10px;border-radius:50%;background:#fff;border:0}
+input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#fff;border:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:fixed;inset:0 0 auto;z-index:20;color:#fff;transition:background .2s;background:linear-gradient(#06181fd9,#06181f00)}
+.top.solid{background:var(--deep)}
+.top .in{display:flex;gap:2px 28px;height:64px;align-items:center;font-weight:600;font-size:16px;white-space:nowrap}
+.top a{padding-block:12px;text-decoration:none}.top a:hover{text-decoration:underline}.top a:first-child{margin-right:auto}
+.top :focus-visible{outline-color:#fff}
+@media(max-width:620px){.top .in{gap:2px 16px;font-size:15px}.top .gh{display:none}}
+</style>
+<nav class="top" id="nav" aria-label="Main"><div class="in"><a href="#top">Rayyan Hassan</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a class="gh" href="https://github.com/Ryino">GitHub</a></div></nav>
+
+<style>
+.hero{background:var(--sea);color:#fff;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);min-height:min(88svh,840px)}
+.lead{align-self:center;padding:96px 48px 56px max(clamp(18px,4vw,48px),calc((100vw - 1320px)/2 + 48px))}
+.lead h1{font-size:clamp(44px,6.4vw,92px);font-stretch:125%;letter-spacing:-.02em;line-height:.98}
+.lead p{font-size:clamp(18px,1.6vw,21px);max-width:29em;margin:22px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:4px;font-weight:600;text-decoration:none;border:1px solid #fff}
+.cta a:first-child{background:#fff;color:var(--deep)}.cta a:hover{background:var(--shelf);border-color:var(--shelf);color:var(--deep)}
+.hero :focus-visible{outline-color:#fff}
+.face{position:relative}.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.face{order:-1;height:min(104vw,56svh)}.face img{object-position:50% 8%}.lead{padding:30px clamp(18px,4vw,48px) 44px}}
+</style>
+<header class="hero" id="top">
+ <div class="lead">
+  <h1>Rayyan<br>Hassan</h1>
+  <p>I work in data science and AI. I’m finishing my MSc at Toronto Metropolitan University and looking for a full-time role from August&nbsp;2027.</p>
+  <div class="cta"><a href="mailto:rayyan.hassan@torontomu.ca">Email me</a><a href="#work">See my work</a></div>
+ </div>
+ <div class="face"><img src="img/rayyan.webp" width="800" height="890" alt="Rayyan Hassan, smiling, in a dark suit and tie"></div>
+</header>
+
+<style>
+.facts{background:var(--deep);color:#fff}
+.facts .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 48px;padding-block:32px}
+.facts b{display:block;font-size:19px;font-stretch:108%;line-height:1.3}.facts span{font-size:16px;color:#d2eaed}
+@media(max-width:860px){.facts .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<section class="facts" aria-label="At a glance"><div class="in">
+ <div><b>MSc, Data Science and Analytics</b><span>Toronto Metropolitan University, finishing August 2027</span></div>
+ <div><b>One year in banking analytics</b><span>United Bank Limited, with an Outstanding Contribution award</span></div>
+ <div><b>Python, SQL, PySpark, scikit-learn, PyTorch</b><span>Machine learning, NLP, computer vision and big data</span></div>
+</div></section>
+
+<style>
+#work{padding-bottom:0}
+.bench{display:grid;grid-template-columns:236px minmax(0,1fr);gap:0 72px;margin-top:44px}
+.rail{position:sticky;top:92px;align-self:start;font-size:16px}
+.rail b{display:block;font-weight:600;margin:0 0 6px;color:var(--soft);font-size:15px}.rail b+*{margin-bottom:22px}
+.rail div{border-left:1px solid var(--line)}
+.rail a{display:block;padding:8px 0 8px 18px;margin-left:-1px;text-decoration:none;border-left:3px solid transparent;color:var(--soft);line-height:1.3}
+.rail a:hover{color:var(--ink)}.rail a.on{color:var(--ink);font-weight:600;border-color:var(--sun)}
+.pj{padding-bottom:clamp(72px,8vw,112px)}
+.pj>p.sum{font-size:clamp(18px,1.5vw,20px);margin:14px 0 26px;color:var(--soft)}
+.demo{background:var(--deep);color:#fff;border-radius:6px;padding:clamp(18px,2.6vw,32px)}.demo :focus-visible{outline-color:#fff}
+.demo.flush{padding:0;overflow:hidden}
+.why{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px 48px;margin-top:26px}
+.why p+p{margin-top:14px}
+.why dl{margin:0;font-size:16px;line-height:1.45}.why dt{color:var(--soft);font-size:15px}.why dd{margin:0 0 12px}.why dd a{font-weight:600;margin-right:18px}
+.num{font-size:clamp(34px,4vw,54px);font-weight:600;font-stretch:115%;line-height:1.05;font-variant-numeric:tabular-nums}
+.demo small{display:block;font-size:14px;color:#c5d8dc;margin-top:12px;line-height:1.45}
+@media(max-width:980px){.bench{grid-template-columns:minmax(0,1fr)}.rail{top:64px;z-index:10;background:#fff;margin-inline:calc(-1*clamp(18px,4vw,48px));padding-inline:clamp(18px,4vw,48px);display:flex;overflow-x:auto;border-bottom:1px solid var(--line);margin-bottom:36px;scrollbar-width:none}.rail b{display:none}.rail div{display:flex;border:0;flex:none;margin:0!important}.rail a{white-space:nowrap;border-left:0;border-bottom:3px solid transparent;padding:13px 0 11px;margin-right:24px}html{scroll-padding-top:136px}}
+@media(max-width:700px){.why{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="work"><div class="in">
+ <h2>Work you can try</h2>
+ <div class="bench">
+ <nav class="rail" id="rail" aria-label="Projects">
+  <b>AI and data science</b><div><a href="#scam">Scam detector</a><a href="#satellite">Satellite PCA</a><a href="#activity">Activity clustering</a><a href="#recommender">Movie recommender</a><a href="#documents">Document Q&amp;A</a><a href="#bigdata">Big data pipeline</a><a href="#fractures">Fracture detection</a><a href="#netflix">Netflix in Spark</a><a href="#more-ai">NLP and brain imaging</a></div>
+  <b>Apps and systems</b><div><a href="#toronto">Toronto apps</a><a href="#systems">Platforms and hardware</a></div>
+ </nav>
+ <div>
+
+<style>
+.scam{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px 48px}
+.game{display:flex;flex-direction:column;min-height:360px}
+.game .n{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:#c5d8dc;font-variant-numeric:tabular-nums}
+.game blockquote{margin:18px 0;background:#fff;color:var(--ink);border-radius:18px 18px 18px 4px;padding:18px 20px;font-size:clamp(17px,1.5vw,20px);line-height:1.45}
+.game .say{margin:0 0 18px;min-height:4.7em}.game .say b{display:block;font-size:20px}
+.game .go{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.game button{min-height:48px;flex:1 1 120px;border:1px solid #fff;background:none;color:#fff;border-radius:4px;font-weight:600}.game button:hover,.game button.next{background:#fff;color:var(--deep)}
+.auc{margin:0;display:grid;gap:18px;align-content:center}.auc div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;font-size:16px;align-items:end}.auc dt,.auc dd{margin:0}.auc dd{font-weight:600;font-size:24px;line-height:1;font-stretch:110%;font-variant-numeric:tabular-nums}
+.auc i{grid-column:1/-1;height:8px;border-radius:0 4px 4px 0;background:linear-gradient(90deg,var(--teal) var(--w),#ffffff24 var(--w))}
+@media(max-width:760px){.scam{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article class="pj" id="scam">
+ <h3>Can you beat my scam detector?</h3><p class="sum">It looked nearly perfect on public data. Then I tested it on Canadian-style messages.</p>
+ <div class="demo scam">
+  <div class="game"><div class="n"><span id="gn">Message 1 of 8</span><span id="gs">You 0, model 0</span></div><blockquote id="gm"></blockquote><p class="say" id="gr" aria-live="polite"></p><div class="go" id="gb"></div></div>
+  <dl class="auc"><div><dt>Public texts</dt><dd>0.996</dd><i style="--w:99.6%"></i></div><div><dt>Canadian messages, same model</dt><dd>0.65</dd><i style="--w:65.3%"></i></div><div><dt>Canadian messages, after adapting</dt><dd>0.79</dd><i style="--w:78.7%"></i></div><small>ROC AUC: 1 is perfect, 0.5 is guessing. The 200 Canadian messages are synthetic; I wrote them with an AI assistant.</small></dl>
+ </div>
+ <div class="why"><div><p>Most student spam filters are tested on the same old public texts. I held out each of 25 message types in turn, so the model is always judged on something it hasn’t seen. Training on both datasets won back part of the loss.</p><p>It still misses half the scams, mostly the ones that rely on pressure instead of a link.</p></div>
+ <dl><dt>Built with</dt><dd>scikit-learn, TF-IDF, logistic regression, Streamlit</dd><dt>Languages</dt><dd>English and French</dd><dt>Links</dt><dd><a href="https://github.com/Ryino/canadian-scam-detector">Code and full results</a></dd></dl></div>
+</article>
+
+<style>
+#map{display:block;width:100%;height:auto;cursor:crosshair}
+#map text{fill:#fff;font-size:34px;font-weight:600;paint-order:stroke;stroke:#06181fb0;stroke-width:7px;pointer-events:none}
+.strip{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px 48px;padding:22px clamp(18px,2.6vw,32px) 28px}
+.strip label{display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:16px}.strip output{font-variant-numeric:tabular-nums}
+.strip p{font-size:15px;line-height:1.45}.strip #cap{min-height:4.4em}
+.strip .seg{margin-top:10px}.strip .seg button{min-height:42px;padding:0 12px;font-size:14px}
+.probe b{display:block;font-size:16px;font-weight:600}.probe #ptext{min-height:2.9em}
+#spec{width:100%;height:132px;display:block;margin-top:12px}#spec text{font-size:13px;fill:#c5d8dc}
+@media(max-width:760px){.strip{grid-template-columns:minmax(0,1fr)}#map text{font-size:64px;stroke-width:12px}}
+</style>
+<article class="pj" id="satellite">
+ <h3>When 99.7% isn’t enough</h3><p class="sum">Rebuilding a satellite photo of the Karachi coast from fewer numbers.</p>
+ <div class="demo flush">
+  <svg id="map" viewBox="0 0 1830 1144" role="img" aria-label="Satellite view of the Arabian Sea and the coast at Karachi, rebuilt from principal components">
+   <image id="sat" href="img/true-5.webp" width="1830" height="1144"/>
+   <text x="1040" y="708" text-anchor="end">Churna Island</text><text x="1800" y="600" text-anchor="end">Karachi</text>
+   <g id="pin" fill="none" pointer-events="none"><circle r="26" stroke="#06181f" stroke-width="14"/><circle r="26" stroke="#fff" stroke-width="6"/></g>
+  </svg>
+  <div class="strip">
+   <div><label for="k"><span>Principal components kept</span><output id="kout" for="k">5 of 10</output></label><input id="k" type="range" min="1" max="10" value="5">
+    <p id="cap" aria-live="polite">The shallow water turns teal. Components 4 and 5 added just 0.26% of the variance.</p>
+    <div class="seg" role="group" aria-label="Colour view"><button id="m-true" aria-pressed="true">True colour</button><button id="m-ir" aria-pressed="false">Infrared</button></div></div>
+   <div class="probe"><b>Read any pixel</b><p id="ptext">Point at the image, or pick a place.</p><div class="seg" role="group" aria-label="Pixel to read" id="places"></div>
+    <svg id="spec" role="img" aria-label="Brightness in ten spectral bands at the chosen pixel: measured, and rebuilt from the components kept"></svg></div>
+  </div>
+ </div>
+ <div class="why"><div><p>Sentinel-2 records this coast, where I worked before moving to Toronto, in ten bands of light. We built PCA up from the covariance matrix to see how few numbers per pixel could stand in for them.</p><p>Three components keep 99.7% of the variance, which sounds like enough. But the teal shallows are still missing, and they don’t return until five.</p></div>
+ <dl><dt>Team</dt><dd>Group project</dd><dt>Built with</dt><dd>NumPy, Rasterio, scikit-learn</dd><dt>Links</dt><dd><a href="https://github.com/Ryino/PCA">Code and report</a></dd></dl></div>
+</article>
+
+<style>
+.har{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px 40px}
+#hc{width:100%;height:400px;display:block}
+.bars{margin-top:22px;display:grid;gap:9px;font-size:15px}.bars>div{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;align-items:center}
+.bars i{display:block;height:8px;border-radius:0 4px 4px 0;margin:2px 0;min-width:0}
+.key{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px;margin-top:18px}.key i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+@media(max-width:760px){.har{grid-template-columns:minmax(0,1fr)}#hc{height:280px}}
+</style>
+<article class="pj" id="activity">
+ <h3>A phone knows you’re still, not that you’re standing</h3><p class="sum">What clustering finds in motion-sensor data when nobody tells it the answers.</p>
+ <div class="demo har">
+  <div><canvas id="hc" role="img" aria-label="Scatter plot of sensor windows. Sitting and standing overlap; moving and still activities sit far apart."></canvas><small>Each dot is a 2.56-second window from a person the model never trained on, on its first two principal components.</small></div>
+  <div><p style="font-size:16px;margin-bottom:12px">Compare any two activities:</p><div class="seg" id="ha" role="group" aria-label="Activities to compare"></div>
+   <div class="key" id="hk"></div><div class="bars" id="hb"></div><p id="ht" aria-live="polite" style="font-size:16px;margin-top:18px;min-height:3.1em"></p></div>
+ </div>
+ <div class="why"><div><p>We grouped smartphone sensor readings from 30 people without using the labels, then checked the groups against what people were really doing. Here, k-means separated moving from still almost perfectly, with 1 of 2,101 windows on the wrong side. Sitting and standing landed in the same groups.</p><p>Two useful surprises: shrinking 561 features to 10 with PCA matched using all of them, and standardizing first, a common default, made the match worse (adjusted Rand index 0.33 against 0.46).</p></div>
+ <dl><dt>Team</dt><dd>Group project for Machine Learning (MSc)</dd><dt>Built with</dt><dd>scikit-learn: PCA, k-means, Gaussian mixtures, Ward</dd><dt>Data</dt><dd>UCI Human Activity Recognition, split by person</dd></dl></div>
+</article>
+
+<style>
+.lsh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px 48px;align-items:center}
+#lc{width:100%;aspect-ratio:1;display:block;image-rendering:pixelated;border-radius:3px}
+.lsh label,.lsh .l{display:block;font-weight:600;font-size:16px;margin:0 0 8px}.lsh .seg{margin-bottom:22px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;border-top:1px solid #ffffff33;padding-top:20px}.two span{font-size:15px;color:#c5d8dc;line-height:1.4;display:block}
+.two .num{font-size:clamp(26px,3vw,40px);color:#fff}
+@media(max-width:760px){.lsh{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article class="pj" id="recommender">
+ <h3>Skip 99.9% of the comparisons</h3><p class="sum">Finding similar films without checking every pair.</p>
+ <div class="demo lsh">
+  <div><canvas id="lc" width="404" height="404" role="img" aria-label="Grid standing for all 1.4 million film pairs, with the checked share lit"></canvas><small>The square is all 1,413,721 film pairs. Lit cells are the share that gets checked; each cell is about 141 pairs.</small></div>
+  <div><span class="l" id="l1">Hash functions</span><div class="seg" id="lh" role="group" aria-labelledby="l1"></div>
+   <span class="l" id="l2">Hashes that must agree</span><div class="seg" id="lr" role="group" aria-labelledby="l2"></div>
+   <div class="two" aria-live="polite"><div><span class="num" id="lp"></span><span>pairs checked</span></div><div><span class="num" id="lq"></span><span>recall in the top 10. Checking every pair gives 1.7%.</span></div></div></div>
+ </div>
+ <div class="why"><div><p>An item-based recommender normally compares every film with every other. We used MinHash and locality-sensitive hashing so that only films with similar audiences get compared. These are our benchmark results for all 12 settings on MovieLens 100K.</p><p>The trade-off: with 256 hashes and 8 agreeing, 0.09% of pairs were enough for better top-10 picks, but predicted ratings were less accurate (average error 0.87 stars against 0.74).</p></div>
+ <dl><dt>Team</dt><dd>Group project for Design of Algorithms and Programming (MSc)</dd><dt>Built with</dt><dd>Python, NumPy, SciPy</dd><dt>Links</dt><dd><a href="https://github.com/Ryino/Item-Based-Collaborative-Filtering-via-Locality-Sensitive-Hashing">Code and benchmarks</a></dd></dl></div>
+</article>
+
+<style>
+.flow{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.flow li{background:var(--panel);padding:18px 16px 22px;transition:background .25s,color .25s;min-height:180px}
+.flow b{display:block;font-size:18px;line-height:1.25;margin-bottom:8px}.flow span{font-size:15px;line-height:1.45;display:block}
+.flow li.on{background:var(--sea)}.flow li.stop{background:#b8440f}.flow li.off{color:#a9bfc4}
+@media(max-width:1180px){.flow{grid-template-columns:minmax(0,1fr)}.flow li{min-height:0;padding:14px 16px}}
+</style>
+<article class="pj" id="documents">
+ <h3>Ask your documents, pay only for answers</h3><p class="sum">Retrieval-augmented generation that knows when to stop.</p>
+ <div class="demo"><div class="seg" role="group" aria-label="Try a question"><button id="r-hit" aria-pressed="true">Answer is in the files</button><button id="r-miss" aria-pressed="false">It isn’t</button></div>
+ <ol class="flow" id="flow"><li class="on"><b>Question</b><span>Sent to an Express endpoint with a user ID.</span></li><li class="on"><b>Embed</b><span>OpenAI embeddings turn it into a vector.</span></li><li class="on"><b>Search</b><span>Pinecone returns up to five chunks, from that user’s files only.</span></li><li class="on"><b>Any match?</b><span id="gate">Yes. The chunks are joined into one context.</span></li><li class="on"><b id="endt">Answer</b><span id="end">LangChain passes the context to the model, which replies from it.</span></li></ol></div>
+ <div class="why"><div><p>A service that answers questions from files you upload. If the search finds nothing in your files, it stops before calling the language model, so the question costs no model tokens.</p></div>
+ <dl><dt>Built with</dt><dd>Node.js, Express, LangChain, Pinecone, OpenAI API</dd><dt>Links</dt><dd><a href="https://github.com/Ryino/LangchainJs_APIs">Code</a></dd></dl></div>
+</article>
+
+<style>
+.lor{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 48px;align-items:center}
+#lo{display:block;width:100%;height:320px}#lo text{font-size:14px;fill:#c5d8dc}
+.lor label{display:block;font-weight:600;margin-top:22px}
+@media(max-width:760px){.lor{grid-template-columns:minmax(0,1fr)}#lo{height:260px}}
+</style>
+<article class="pj" id="bigdata">
+ <h3>The 80/20 rule didn’t show up</h3><p class="sum">250,000 purchases through HDFS, Spark and Iceberg, batch and streaming.</p>
+ <div class="demo lor">
+  <svg id="lo" role="img" aria-label="Curve of spending share by top share of customers"></svg>
+  <div aria-live="polite"><span class="num" id="ls">35%</span><p id="lt"></p><label for="lx">Share of customers, biggest spenders first</label><input id="lx" type="range" min="1" max="100" value="20"><small>The purchase data is a synthetic Kaggle set, so this describes the dataset, not real shoppers.</small></div>
+ </div>
+ <div class="why"><div><p>We built a pipeline on a Docker cluster that stores, cleans and summarizes purchases to ask who buys, what sells and when. Streaming totals matched the batch run in all 45 months, even after stopping and restarting the job.</p><p>My part was the spending analysis shown here, and recomputing the team’s results independently in pandas. All 50 checks agreed.</p></div>
+ <dl><dt>Team</dt><dd>Group project for Management of Data and Big Data Tools (MSc)</dd><dt>Built with</dt><dd>HDFS, Spark, Structured Streaming, Spark SQL, Apache Iceberg, Docker</dd></dl></div>
+</article>
+
+<style>
+.film{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px 40px;align-items:center}
+.film .box{border-radius:4px;overflow:hidden;background:#000}.film .box img{display:block;width:100%;height:auto;aspect-ratio:768/552;object-fit:cover}
+.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:22px 0}
+.thumbs button{aspect-ratio:4/3;padding:0;border:2px solid transparent;border-radius:4px;overflow:hidden;background:#000;opacity:.6}.thumbs button[aria-pressed=true]{border-color:#fff;opacity:1}.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+#xcap{min-height:4.7em}
+@media(max-width:760px){.film{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article class="pj" id="fractures">
+ <h3>Check my fracture detector’s work</h3><p class="sum">What the model saw, next to what the annotators marked.</p>
+ <div class="demo film"><div class="box"><img id="xr" src="img/xray-forearm-model.webp" alt="Forearm X-ray with the model's predicted fracture box" width="768" height="552"></div>
+  <div><div class="seg" role="group" aria-label="Which boxes to show"><button id="x-model" aria-pressed="true">Model</button><button id="x-label" aria-pressed="false">Annotation</button></div><div class="thumbs" id="thumbs" role="group" aria-label="Choose an X-ray"></div><p id="xcap" aria-live="polite"></p></div></div>
+ <div class="why"><div><p>We trained a YOLOv8 model to find and name fractures in X-rays. These four come from the validation set. It does best on the humerus and forearm, and worst on elbows and wrists, so I’ve included misses as well as hits.</p><p>It’s a learning project, not a diagnostic tool.</p></div>
+ <dl><dt>Team</dt><dd>Group project</dd><dt>Built with</dt><dd>PyTorch, Ultralytics YOLOv8</dd><dt>Links</dt><dd><a href="https://github.com/Ryino/Bone-Fracture-detection-">Code</a><a href="https://drive.google.com/file/d/1ZLI6IKcgRYurvqVFrKfSB8v8jAXlj3sR/view">Report</a></dd></dl></div>
+</article>
+
+<style>
+.plot{position:relative}.plot .key{margin:0 0 10px}#ch{display:block;width:100%;height:300px;touch-action:pan-y}#ch text{font-size:14px;fill:#c5d8dc}#ch .d{fill:#fff;font-weight:600}
+#tip{position:absolute;top:70px;background:#fff;color:var(--ink);font-size:14px;padding:7px 11px;border-radius:4px;pointer-events:none;white-space:nowrap}
+.plot summary{cursor:pointer;padding:10px 0;font-size:15px}.plot table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}.plot td,.plot th{text-align:right;padding:4px 8px;border-top:1px solid #ffffff2e}.plot th:first-child,.plot td:first-child{text-align:left}
+</style>
+<article class="pj" id="netflix">
+ <h3>When series overtook films on Netflix</h3><p class="sum">Exploring 8,807 titles in PySpark.</p>
+ <div class="demo plot"><div class="key"><span><i style="background:var(--sun)"></i>Films</span><span><i style="background:var(--teal)"></i>Series</span><span style="color:#c5d8dc">Titles by release year</span></div>
+  <svg id="ch" role="img" aria-label="Line chart of films and series by release year, 2008 to 2021. Series pass films in 2021."></svg><div id="tip" hidden></div>
+  <details><summary>See the numbers</summary><table><thead><tr><th>Year</th><th>Films</th><th>Series</th></tr></thead><tbody id="tb"></tbody></table></details></div>
+ <div class="why"><div><p>Films peaked with 2017 and 2018 releases while series kept growing. Among 2021 releases, series led 315 to 277, though the dataset stops partway through that year.</p></div>
+ <dl><dt>Built with</dt><dd>PySpark, Docker, Jupyter</dd><dt>Links</dt><dd><a href="https://github.com/Ryino/netflix-spark-eda">Notebook</a></dd></dl></div>
+</article>
+
+<style>
+.rows{border-bottom:1px solid var(--line)}
+.rows>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:6px 40px;padding:24px 0;border-top:1px solid var(--line)}
+.rows h4{margin:0;font-size:21px;font-stretch:112%;font-weight:600;line-height:1.25}.rows small{display:block;font-size:15px;color:var(--soft);margin-top:4px}.rows p+p{margin-top:8px}.rows p a{font-weight:600;margin-right:18px}
+.pj>.rows{margin-top:24px}
+@media(max-width:700px){.rows>div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article class="pj" id="more-ai">
+ <h3>NLP and brain imaging</h3>
+ <div class="rows">
+  <div><h4>Text Purity<small>TensorFlow, Keras, Gradio</small></h4><div><p>A bidirectional LSTM that reads a comment and flags six kinds of toxicity, including threats, insults and identity hate. Trained on the Jigsaw comments dataset.</p><p><a href="https://github.com/Ryino/Text-Purity">Code</a></p></div></div>
+  <div><h4>fMRI analysis<small>Statistical parametric mapping</small></h4><div><p>First-level analysis of an fMRI dataset, with a written report and slides.</p><p><a href="https://drive.google.com/file/d/1WjefX_pudtTSEqcDy0znfOmHPoBvEInd/view">Report</a><a href="https://docs.google.com/presentation/d/1C-TPOlx62JddGRHQDo8pWKUnUZYvaGqc/edit">Slides</a></p></div></div>
+ </div>
+</article>
+
+<style>
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 32px;margin-top:26px}
+.pair video,.pair img{display:block;width:100%;aspect-ratio:1000/532;object-fit:cover;height:auto;border-radius:6px;border:1px solid var(--line)}
+.pair h4{margin:20px 0 8px;font-size:23px;font-stretch:112%;font-weight:600;line-height:1.2}.pair p+p{margin-top:10px}.pair p a{font-weight:600;margin-right:18px}
+@media(max-width:700px){.pair{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article class="pj" id="toronto">
+ <h3>Two apps for Toronto</h3>
+ <div class="pair">
+  <div><video id="race" src="img/race.mp4" poster="img/race.webp" width="1000" height="532" muted playsinline controls preload="none" aria-label="Screen recording of a race across downtown Toronto between a 503 replacement bus and a walker"></video><h4>Streetcar vs. Human</h4><p>Would you get there faster on foot? This Python app uses live TTC arrival predictions to race a walk against the streetcar, door to door. Here, the 503 replacement bus beats a brisk walk by 17 minutes.</p><p><a href="https://github.com/Ryino/streetcar-vs-human">Code</a></p></div>
+  <div><a href="https://ryino.github.io/toronto-g1-prep/"><img src="img/g1.webp" alt="Open the Toronto G1 test prep app" width="1200" height="630"></a><h4>Toronto G1 test prep</h4><p>A free study app for Ontario’s first driving test, in English and French. It has 113 practice questions and a 40-question mock test, and it works offline.</p><p><a href="https://ryino.github.io/toronto-g1-prep/">Open the app</a><a href="https://github.com/Ryino/toronto-g1-prep">Code</a></p></div>
+ </div>
+</article>
+
+<style>
+.lamp{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}.lamp label{font-weight:600}
+.lamp input{width:112px;height:44px;border:1px solid var(--soft);border-radius:4px;padding:0 12px;letter-spacing:.1em}.lamp button{border:0;background:var(--ink);color:#fff;padding:0 18px;border-radius:4px;font-weight:600}
+#led{width:26px;height:26px;border-radius:50%;background:#dfe7e9;border:2px solid var(--soft)}#led.on{background:#ff5a2b;border-color:#ff5a2b;box-shadow:0 0 18px #ff5a2b}#code{font-weight:700;letter-spacing:.12em}
+</style>
+<article class="pj" id="systems">
+ <h3>Platforms and hardware</h3>
+ <div class="rows">
+  <div><h4>DineHub<small>Node.js, Flutter, MongoDB, Docker</small></h4><div><p>A campus food-ordering marketplace serving more than 2,000 active users. I worked on its architecture.</p><p><a href="https://drive.google.com/file/d/1Yqves3g7ofKfKLwtObjULu9r8pU0pdMu/view">Presentation</a></p></div></div>
+  <div><h4>TrustWork<small>Solidity, Hardhat, Vanar</small></h4><p>An escrow platform for freelance work. A smart contract holds the payment and releases it at agreed milestones. In simulation, payment disputes fell by 85%.</p></div>
+  <div><h4>Morse encoder<small>Verilog, FPGA, group project</small></h4><div><p>A state machine on an FPGA that stores up to six digits and blinks them out on an LED. Try it here at four times the hardware’s speed.</p><div class="lamp"><label for="dig">Digits</label><input id="dig" inputmode="numeric" maxlength="6" value="2027" autocomplete="off"><button id="send">Send</button><span id="led" aria-hidden="true"></span><span id="code" aria-live="polite"></span></div><p style="margin-top:12px"><a href="https://github.com/Ryino/Morse-Code-in-Verilog">Code</a></p></div></div>
+ </div>
+</article>
+ </div></div>
+</div></section>
+<style>
+.exp{background:var(--sea);color:#fff}
+.exp :focus-visible{outline-color:#fff}
+.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px 40px;padding:28px 0;border-top:1px solid #ffffff4d}
+.exp .list{margin-top:36px}.exp figure{margin:24px 0 4px}.exp figure img{display:block;width:100%;height:auto;border-radius:6px}.exp figcaption{font-size:15px;color:#d2eaed;margin-top:10px}.exp .small{max-width:400px}.job h3{font-size:22px}.job h3+span,.job .when{display:block;font-size:16px;color:#d2eaed}
+.job.big h3{font-size:clamp(26px,3vw,36px)}.job.big p{font-size:clamp(18px,1.7vw,21px)}
+.job p+p{margin-top:10px}.exp h2.sub{margin-top:72px}
+@media(max-width:860px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="exp band" id="experience"><div class="in">
+ <h2>Experience</h2>
+ <div class="list">
+  <div class="job big"><div><h3>United Bank Limited</h3><span>Science and Engineering Associate</span><span class="when">Karachi, Aug 2025 to Aug 2026</span></div><div><p>I analysed transactions and merchant onboarding for the launch of Raast P2M, a person-to-merchant payments service, and received an Outstanding Contribution award for it.</p><p>I also worked with large merchant-acquiring datasets in Consumer Banking to streamline onboarding and improve operational reporting.</p><figure><img src="img/award.webp" width="1020" height="740" loading="lazy" alt="Rayyan receiving a trophy on stage at a ceremony titled Spirit of Teamwork and Excellence, celebrating UBL’s best performers"><figcaption>Receiving the award at UBL’s P2M and POS ceremony</figcaption></figure></div></div>
+  <div class="job"><div><h3>VANAR</h3><span>Blockchain Engineering Intern</span><span class="when">Remote, June to Aug 2024</span></div><p>Built decentralised applications with Solidity, Hardhat and Ethers.js, and reduced transaction latency.</p></div>
+  <div class="job"><div><h3>Reactree</h3><span>AI Engineering Intern</span><span class="when">Karachi, July to Sept 2023</span></div><p>Added speech-to-text to client products using Whisper and Replicate, so people could run tasks by voice.</p></div>
+ </div>
+ <h2 class="sub">Education</h2>
+ <div class="list">
+  <div class="job"><div><h3>Toronto Metropolitan University</h3><span class="when">Sept 2026 to Aug 2027 (expected)</span></div><p>MSc, Data Science and Analytics</p></div>
+  <div class="job"><div><h3>GIK Institute</h3><span class="when">Swabi, Pakistan, Aug 2021 to June 2025</span></div><div><p>BSc, Computer Engineering. Dean’s Honor Roll, and second place for my final-year project at the 2025 Open House.</p><figure class="small"><img src="img/graduation.webp" width="710" height="632" loading="lazy" alt="Rayyan in cap and gown receiving his degree folder"><figcaption>Receiving my degree</figcaption></figure></div></div>
+ </div>
+</div></section>
+
+<style>
+.sk .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px 72px}
+.sk dl{margin:28px 0 0}.sk dt{font-weight:600;margin-top:20px}.sk dd{margin:4px 0 0;max-width:52ch}
+@media(max-width:860px){.sk .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sk band"><div class="in">
+ <div><h2>Tools I use</h2><dl>
+  <dt>Data and AI</dt><dd>Pandas, NumPy, scikit-learn, PyTorch, TensorFlow, YOLO, Spark and PySpark, Apache Iceberg, HDFS, OpenAI API, LangChain, Pinecone, Tableau, advanced Excel</dd>
+  <dt>Languages</dt><dd>Python, SQL, C and C++, Solidity, MATLAB, Verilog, HTML and CSS</dd>
+  <dt>Infrastructure</dt><dd>AWS (Lambda, S3), Docker, Git, MongoDB, Firebase</dd>
+  <dt>Certificates</dt><dd>Google Data Analytics Specialization, Google Python Crash Course, MATLAB Onramp, Udemy C++</dd></dl></div>
+ <div><h2>Beyond the code</h2><dl>
+  <dt>GIKI Science Society, Tech and Liaison Head</dt><dd>Led more than 70 volunteers running the All-Pakistan Science Fair and the International Science Youth Symposium.</dd>
+  <dt>Commffest Toronto, Volunteer</dt><dd>Set up venues and looked after guests across several festival dates in autumn 2026.</dd>
+  <dt>Nixor Hospital, Senior Volunteer</dt><dd>Led a team making masks for people in need during the pandemic.</dd></dl></div>
+</div></section>
+</main>
+
+<style>
+.end{position:relative;padding-block:clamp(72px,10vw,140px) 28px;background:var(--deep)}
+.end p{font-size:20px;margin:18px 0 26px}.end .mail{font-size:clamp(20px,3.4vw,38px);font-weight:600;font-stretch:112%;overflow-wrap:anywhere}
+.end .row{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
+.end button{border:1px solid #fff;background:none;color:#fff;border-radius:4px;padding:0 18px;font-weight:600}.end button:hover{background:#fff;color:var(--deep)}
+.end .links{margin-top:20px;display:flex;gap:24px}.end .links a{padding-block:10px;font-weight:600}.end small{display:block;margin-top:72px;font-size:14px;color:#c8d9dd}
+</style>
+<footer class="end dark" id="contact"><div class="in">
+ <h2>Hiring for data science or AI?</h2>
+ <p>I’m in Toronto and available full-time from August 2027.</p>
+ <div class="row"><a class="mail" href="mailto:rayyan.hassan@torontomu.ca">rayyan.hassan@torontomu.ca</a><button id="copy">Copy email</button></div>
+ <div class="links"><a href="https://www.linkedin.com/in/rayyan1hassan/">LinkedIn</a><a href="https://github.com/Ryino">GitHub</a></div>
+ <small>Satellite imagery contains modified Copernicus Sentinel data 2023. X-rays from Kaggle’s Bone Fracture Detection: Computer Vision Project dataset. Activity data from the UCI HAR dataset (Anguita et al., 2013), CC BY 4.0. Race map © OpenStreetMap contributors.</small>
+</div></footer>
+
+<script src="data.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i), calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const press=(a,b)=>{a.setAttribute('aria-pressed',true);b.setAttribute('aria-pressed',false)};
+const fill=e=>e.style.setProperty('--p',(e.value-e.min)/(e.max-e.min)*100+'%');
+const ro=(el,f)=>{const r=new ResizeObserver(f);r.observe(el)};
+
+/* Header and project index */
+const nav=()=>$('nav').classList.toggle('solid',scrollY>40);addEventListener('scroll',nav,{passive:true});nav();
+const links=[...$('rail').querySelectorAll('a')],arts=links.map(a=>$(a.hash.slice(1)));let cur=-1;
+const spy=()=>{let i=0;arts.forEach((a,n)=>{if(a.getBoundingClientRect().top<innerHeight*.4)i=n});if(i==cur)return;cur=i;links.forEach((l,n)=>{l.classList.toggle('on',n==i);n==i?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current')});const r=$('rail');if(r.scrollWidth>r.clientWidth)r.scrollTo({left:links[i].offsetLeft-20,behavior:calm?'auto':'smooth'})};
+addEventListener('scroll',spy,{passive:true});spy();
+
+/* Satellite: each frame is the full image rebuilt from k principal components */
+const caps=['One number per pixel. The coastline survives, the colour doesn’t.','Farmland and mangroves start to separate from bare ground.','The land gets its colour back. That’s 99.7% of the variance, but the water is still grey-blue.','Little changes to the eye, though error in two red-edge bands falls by more than half.','The shallow water turns teal. Components 4 and 5 added just 0.26% of the variance.','Average error is now under 12 units, down from 110 with one component.','The blue and green bands are almost exact.','You’d need a difference map to see what’s left.','One component short of the original.','All ten components: the original image, with nothing lost.'];
+let mode='true',seq=0,timer;const cache={};
+const load=(m,k)=>cache[m+k]??=(()=>{const i=new Image;i.src=`img/${m}-${k}.webp`;return i.decode().then(()=>i.src).catch(()=>{delete cache[m+k]})})();
+async function show(){const k=+$('k').value,n=++seq;$('kout').textContent=k+' of 10';fill($('k'));probe();
+ $('cap').textContent=mode=='true'?caps[k-1]:k==1?'One component can’t tell plants from rock. Add a second.':'Infrared view. Healthy plants show green, and the brightest patches are mangroves by the harbour.';
+ const s=await load(mode,k);if(s&&n==seq)$('sat').setAttribute('href',s)}
+const stop=()=>clearTimeout(timer);
+
+/* Pixel probe: PCA reconstruction computed here, x = mean + sum of (score * component) */
+const B=['Blue','Green','Red','','','','Near infrared','','','Shortwave'],P=SPEC,places=[['Shallows',1138,285],['Mangroves',1596,760],['City',1769,671],['Deep water',406,406]];
+let px=places[0][1],py=places[0][2],pix,pname='Shallows';
+const probe=()=>{$('pin').setAttribute('transform',`translate(${px} ${py})`);if(!pix)return;
+ const cx=Math.min(P.w-1,Math.max(0,px/10|0)),cy=Math.min(P.h-1,Math.max(0,py/10|0)),k=+$('k').value;
+ const x=P.mu.map((_,b)=>P.lo[b]+pix[((b*P.h+cy)*P.w+cx)*4]/255*(P.hi[b]-P.lo[b])),r=[...P.mu];
+ for(let c=0;c<k;c++){const s=x.reduce((t,v,b)=>t+(v-P.mu[b])*P.v[c][b],0);P.v[c].forEach((v,b)=>r[b]+=s*v)}
+ const err=Math.sqrt(x.reduce((t,v,b)=>t+(v-r[b])**2,0)/10);
+ $('ptext').textContent=`${pname||'This spot'}: ${err<1?'an exact match':`off by ${Math.round(err)} on average, from a mean brightness of ${Math.round(x.reduce((a,b)=>a+b)/10).toLocaleString('en-CA')}`}.`;
+ const sv=$('spec'),W=sv.clientWidth,H=132;if(!W)return;const all=[...x,...r],mn=Math.min(...all),mx=Math.max(...all),pad=Math.max(150,(mx-mn)*.08),X=i=>10+i*(W-20)/9,Y=v=>100-(v-mn+pad)/(mx-mn+2*pad)*78;
+ const line=a=>'M'+a.map((v,i)=>X(i)+' '+Y(v)).join('L');
+ sv.innerHTML=`<path d="M0 102H${W}" stroke="#ffffff40"/><path d="${line(x)}" fill="none" stroke="#fff" stroke-width="2"/>${x.map((v,i)=>`<circle cx="${X(i)}" cy="${Y(v)}" r="3.5" fill="#fff"/>`).join('')}<path d="${line(r)}" fill="none" stroke="#f08a52" stroke-width="2.5" stroke-dasharray="6 4"/><text x="2" y="14" style="fill:#fff">Measured</text><text x="76" y="14" style="fill:#f5a77c">Rebuilt</text><text x="2" y="122">Blue</text><text x="${W-2}" y="122" text-anchor="end">Shortwave infrared</text>`};
+{const im=new Image;im.onload=()=>{const c=document.createElement('canvas');c.width=P.w;c.height=P.h*10;const g=c.getContext('2d');g.drawImage(im,0,0);pix=g.getImageData(0,0,c.width,c.height).data;probe()};im.src=P.png}
+$('places').innerHTML=places.map((p,i)=>`<button id="p${i}" aria-pressed="${!i}">${p[0]}</button>`).join('');
+const pick=i=>places.forEach((_,j)=>$('p'+j).setAttribute('aria-pressed',i==j));
+places.forEach((p,i)=>$('p'+i).addEventListener('click',()=>{[pname,px,py]=p;pick(i);probe()}));
+const at=e=>{const s=$('map'),q=new DOMPoint(e.clientX,e.clientY).matrixTransform(s.getScreenCTM().inverse());px=Math.round(q.x);py=Math.round(q.y);pname='';pick(-1);probe()};
+$('map').addEventListener('pointermove',e=>{if(e.pointerType=='mouse')at(e)});$('map').addEventListener('click',at);
+ro($('spec'),probe);
+
+$('k').addEventListener('input',()=>{stop();show()});
+for(const m of['true','ir'])$('m-'+m).addEventListener('click',()=>{stop();mode=m;press($('m-'+m),$('m-'+(m=='ir'?'true':'ir')));show();for(let k=1;k<11;k++)load(m,k)});
+{const io=new IntersectionObserver(async v=>{if(!v[0].isIntersecting)return;io.disconnect();await Promise.all([1,2,3,4,5].map(k=>load('true',k)));
+ if(!calm&&seq==0){const step=k=>{$('k').value=k;show();if(k<5)timer=setTimeout(step,k==1?900:650,k+1)};step(1)}
+ for(let k=6;k<11;k++)load('true',k)},{threshold:.3});io.observe($('map'))}
+
+/* Scam round: [message, is a scam, flagged by the model when that type was held out of training] */
+const M=[["Canada Post: your package is held at our depot. Pay the $2.99 redelivery fee here: [link]", 1, 1], ["Your driver is 3 stops away. Follow along on the map [link]", 0, 0], ["Interac e-Transfer: Priya sent you $45.00 and the money has been automatically deposited into your account", 0, 1], ["This is the fraud department at [bank]. An employee is stealing from clients and we need your help to catch them. Keep this confidential and call [phone number]", 1, 0], ["You were sent $150.00 (CAD). Money will be returned to sender tonight unless you confirm your banking details [link]", 1, 1], ["Your password was changed on December 3. If this was you, no action is needed", 0, 0], ["Grandma it’s me, I was in an accident and I’m in jail. I need $6,000 for bail, please don’t tell mom", 1, 0], ["Did you try to spend $412.00 at ELECTRONICS CO? Reply YES or NO. We will never ask for your password", 0, 0]];
+let gi=0,you=0,bot=0;const word=v=>v?'scam':'genuine';
+const btn=(t,f,c='')=>{const b=document.createElement('button');b.textContent=t;b.className=c;b.onclick=f;$('gb').append(b);return b};
+const tally=()=>$('gs').textContent=`You ${you}, model ${bot}`;
+const ask=()=>{$('gn').textContent=`Message ${gi+1} of ${M.length}`;tally();$('gm').hidden=false;$('gm').textContent=M[gi][0];$('gr').textContent='';$('gb').innerHTML='';const a=btn('Scam',()=>tell(1));btn('Genuine',()=>tell(0));return a};
+const say=(h,t)=>{const b=document.createElement('b');b.textContent=h;$('gr').replaceChildren(b,t)};
+const tell=g=>{const [,y,m]=M[gi];you+=g==y;bot+=m==y;tally();say(`${g==y?'Right':'Not this time'}. It’s ${y?'a scam':'genuine'}.`,`The model said ${word(m)}, so it got this one ${m==y?'right':'wrong'}.`);$('gb').innerHTML='';
+ btn(gi<M.length-1?'Next message':'See the result',()=>{gi++;gi<M.length?ask().focus():done()},'next').focus()};
+const done=()=>{$('gn').textContent='Result';$('gm').hidden=true;say(you>bot?`You win, ${you} to ${bot}.`:you==bot?`A tie, ${you} each.`:`The model wins, ${bot} to ${you}.`,'I picked these eight to show its strengths and its blind spots. Across all 200 Canadian messages it gets 140 right.');$('gb').innerHTML='';btn('Play again',()=>{gi=you=bot=0;ask().focus()},'next').focus()};
+ask();
+
+/* Play the race once when it scrolls into view */
+if(!calm){const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();$('race').play().catch(()=>{})}},{threshold:.6});io.observe($('race'))}
+
+/* Activity clustering */
+const act=['Walking','Upstairs','Downstairs','Sitting','Standing','Lying'],hue=['#e0662a','#1f9fb0'],tot=HART.map(r=>r.reduce((a,b)=>a+b));let two=[3,4];
+$('ha').innerHTML=act.map((a,i)=>`<button id="a${i}">${a}</button>`).join('');
+const harDraw=()=>{const c=$('hc'),W=c.clientWidth,H=c.clientHeight,d=devicePixelRatio||1;if(!W)return;c.width=W*d;c.height=H*d;const g=c.getContext('2d');g.scale(d,d);
+ const dot=(i,f,r,a)=>{g.globalAlpha=a;g.fillStyle=f;g.beginPath();g.arc(8+HAR[0][i]/1000*(W-16),8+HAR[1][i]/1000*(H-16),r,0,7);g.fill()};
+ HAR[2].forEach((y,i)=>{if(!two.includes(y-1))dot(i,'#6d858c',1.8,.45)});HAR[2].forEach((y,i)=>{const n=two.indexOf(y-1);if(n>=0)dot(i,hue[n],2.8,.8)})};
+const har=()=>{act.forEach((_,i)=>$('a'+i).setAttribute('aria-pressed',two.includes(i)));const [a,b]=two,A=HART[a].map(v=>v/tot[a]),Z=HART[b].map(v=>v/tot[b]);
+ $('hk').innerHTML=two.map((t,n)=>`<span><i style="background:${hue[n]}"></i>${act[t]}</span>`).join('');
+ $('hb').innerHTML=A.map((v,i)=>`<div><span>Group ${i+1}</span><span><i style="width:${v*100}%;background:${hue[0]}"></i><i style="width:${Z[i]*100}%;background:${hue[1]}"></i></span></div>`).join('');
+ const o=Math.round(A.reduce((s,v,i)=>s+Math.min(v,Z[i]),0)*100);$('ht').textContent=`${act[a]} and ${act[b].toLowerCase()} overlap by ${o}% across the six groups. ${o>70?'To the algorithm, they’re almost the same thing.':o>25?'They’re partly mixed up.':'They’re easy to tell apart.'}`;harDraw()};
+act.forEach((_,i)=>$('a'+i).addEventListener('click',()=>{if(!two.includes(i)){two=[two[1],i];har()}}));har();ro($('hc'),harDraw);
+
+/* Recommender: lit cells in a shuffled 100 by 100 grid */
+const order=[...Array(1e4).keys()];{let s=7;for(let i=9999;i>0;i--){s=(s*16807)%2147483647;const j=s%(i+1);[order[i],order[j]]=[order[j],order[i]]}}
+let lh=256,lr=8;const HS=[32,64,128,256],RS=[2,4,8,16],find=()=>LSH.find(x=>x[0]==lh&&x[2]==lr);
+$('lh').innerHTML=HS.map(h=>`<button id="h${h}">${h}</button>`).join('');$('lr').innerHTML=RS.map(r=>`<button id="w${r}">${r}</button>`).join('');
+const lsh=()=>{const x=find();HS.forEach(h=>$('h'+h).setAttribute('aria-pressed',h==lh));RS.forEach(r=>{$('w'+r).setAttribute('aria-pressed',r==lr);$('w'+r).disabled=!LSH.some(y=>y[0]==lh&&y[2]==r)});
+ const g=$('lc').getContext('2d'),n=Math.max(1,Math.round(x[3]/1413721*1e4));g.fillStyle='#06181f';g.fillRect(0,0,404,404);order.forEach((c,i)=>{g.fillStyle=i<n?'#ff8a4f':'#12343f';g.fillRect(2+c%100*4,2+(c/100|0)*4,3,3)});
+ $('lp').textContent=x[3].toLocaleString('en-CA');$('lq').textContent=(x[4]*100).toFixed(1)+'%'};
+HS.forEach(h=>$('h'+h).addEventListener('click',()=>{lh=h;if(!find())lr=LSH.filter(y=>y[0]==h).sort((a,b)=>Math.abs(Math.log2(a[2]/lr))-Math.abs(Math.log2(b[2]/lr)))[0][2];lsh()}));RS.forEach(r=>$('w'+r).addEventListener('click',()=>{lr=r;lsh()}));lsh();
+
+/* Document Q&A */
+const rag=hit=>{press($(hit?'r-hit':'r-miss'),$(hit?'r-miss':'r-hit'));const li=$('flow').children;li[3].className=hit?'on':'stop';li[4].className=hit?'on':'off';
+ $('gate').textContent=hit?'Yes. The chunks are joined into one context.':'No. The request ends here.';$('endt').textContent=hit?'Answer':'Model not called';$('end').textContent=hit?'LangChain passes the context to the model, which replies from it.':'No completion is requested, so there’s nothing to pay for.'};
+$('r-hit').addEventListener('click',()=>rag(true));$('r-miss').addEventListener('click',()=>rag(false));
+
+/* Spending curve */
+const lor=()=>{const s=$('lo'),W=s.clientWidth,H=s.clientHeight,n=+$('lx').value,v=LORENZ[n];if(!W)return;const L=44,R=12,T=12,Bo=34,X=p=>L+p/100*(W-L-R),Y=p=>H-Bo-p/100*(H-T-Bo);fill($('lx'));
+ $('ls').textContent=(v<10?v.toFixed(1):Math.round(v))+'%';$('lt').textContent=`of spending comes from the top ${n}% of customers.`+(n==20?' The 80/20 rule would say 80%.':'');
+ s.innerHTML=[0,50,100].map(p=>`<path d="M${L} ${Y(p)}H${W-R}" stroke="#ffffff24"/><text x="${L-8}" y="${Y(p)+5}" text-anchor="end">${p}%</text>`).join('')+`<text x="${L}" y="${H-12}">0</text>${W>440?`<text x="${X(50)}" y="${H-12}" text-anchor="middle">50%</text>`:''}<text x="${W-R}" y="${H-12}" text-anchor="end">100% of customers</text>`
+ +`<path d="M${X(0)} ${Y(0)}L${X(100)} ${Y(100)}" stroke="#8ba2a8" stroke-dasharray="4 5"/><text x="${X(66)}" y="${Y(54)}">Everyone equal</text><path d="M${LORENZ.map((q,i)=>X(i)+' '+Y(q)).join('L')}" fill="none" stroke="#1f9fb0" stroke-width="3"/>`
+ +`<circle cx="${X(20)}" cy="${Y(80)}" r="6" fill="none" stroke="#fff" stroke-width="2"/><text x="${X(20)+12}" y="${Y(80)+5}" style="fill:#fff">80/20 rule</text><path d="M${X(n)} ${Y(0)}V${Y(v)}" stroke="#e0662a" stroke-width="2"/><circle cx="${X(n)}" cy="${Y(v)}" r="7" fill="#e0662a" stroke="#06181f" stroke-width="2"/>`};
+$('lx').addEventListener('input',lor);ro($('lo'),lor);
+
+/* X-ray reader */
+const X=[['forearm','Forearm','The model found the fracture, with low confidence (0.3).','The annotators marked the same spot.'],['shoulder','Shoulder','The model found the fracture (confidence 0.4).','The annotators marked the same spot.'],['humerus','Upper arm','The model put a small box near the injury but called it a shoulder fracture.','The annotators marked a larger area and labelled it humerus.'],['elbow','Elbow','A miss. The model reported nothing here.','The annotators marked an elbow fracture.']];
+let xi=0,xs='model';
+$('thumbs').innerHTML=X.map((x,i)=>`<button id="t${i}" aria-label="${x[1]} X-ray" aria-pressed="${!i}"><img src="img/xray-${x[0]}-model.webp" alt=""></button>`).join('');
+const xray=()=>{const x=X[xi];$('xr').src=`img/xray-${x[0]}-${xs}.webp`;$('xcap').textContent=x[xs=='model'?2:3];$('xr').alt=`${x[1]} X-ray. ${$('xcap').textContent}`;X.forEach((_,i)=>$('t'+i).setAttribute('aria-pressed',i==xi))};
+X.forEach((_,i)=>$('t'+i).addEventListener('click',()=>{xi=i;xray()}));
+for(const s of['model','label'])$('x-'+s).addEventListener('click',()=>{xs=s;press($('x-'+s),$('x-'+(s=='model'?'label':'model')));xray()});
+xray();
+
+/* Netflix chart: counts by release_year from netflix_titles.csv */
+const D=[[2008,113,23],[2009,118,34],[2010,154,40],[2011,145,40],[2012,173,64],[2013,225,63],[2014,264,88],[2015,398,162],[2016,658,244],[2017,767,265],[2018,767,380],[2019,633,397],[2020,517,436],[2021,277,315]];
+$('tb').innerHTML=D.map(r=>`<tr><td>${r.join('</td><td>')}</td></tr>`).join('');
+const ch=$('ch');let gx=()=>0;
+const draw=()=>{const W=ch.clientWidth,H=300,L=38,R=14,T=26,Bo=30;if(!W)return;gx=i=>L+i*(W-L-R)/13;const y=v=>T+(800-v)/800*(H-T-Bo);
+ let s=[0,200,400,600,800].map(v=>`<path d="M${L} ${y(v)}H${W-R}" stroke="#ffffff24"/><text x="${L-8}" y="${y(v)+5}" text-anchor="end">${v}</text>`).join('');
+ s+=D.map((r,i)=>(W>520?i%2==1:i%4==1)?`<text x="${gx(i)}" y="${H-6}" text-anchor="${i==13?'end':'middle'}">${r[0]}</text>`:'').join('')+'<path id="cx" stroke="#c5d8dc" visibility="hidden"/>';
+ s+=[1,2].map(n=>`<path d="M${D.map((r,i)=>gx(i)+' '+y(r[n])).join('L')}" fill="none" stroke="${hue[n-1]}" stroke-width="2.5" stroke-linejoin="round"/><circle cx="${gx(13)}" cy="${y(D[13][n])}" r="5" fill="${hue[n-1]}" stroke="#06181f" stroke-width="2"/>`).join('');
+ ch.innerHTML=s+`<text class="d" x="${gx(9.5)}" y="${y(767)-9}" text-anchor="middle">767 films a year</text><text class="d" x="${W-R}" y="${y(215)}" text-anchor="end">Series lead</text>`};
+ro(ch,draw);
+ch.addEventListener('pointermove',e=>{const b=ch.getBoundingClientRect(),x=e.clientX-b.left,i=Math.max(0,Math.min(13,Math.round((x-gx(0))/(gx(1)-gx(0))))),t=$('tip'),l=$('cx');l.setAttribute('d',`M${gx(i)} 26V270`);l.setAttribute('visibility','visible');t.hidden=false;t.textContent=`${D[i][0]}: ${D[i][1]} films, ${D[i][2]} series`;t.style.left=Math.max(8,Math.min(ch.offsetLeft+gx(i)+12,ch.parentNode.clientWidth-t.offsetWidth-8))+'px'});
+ch.addEventListener('pointerleave',()=>{$('tip').hidden=true;$('cx')?.setAttribute('visibility','hidden')});
+
+/* Morse lamp: hardware timing is dot 1 s, dash 3 s, gap 0.5 s, digit pause 10 s; here divided by four */
+let run=0;const wait=t=>new Promise(r=>setTimeout(r,t)),mor=d=>[0,1,2,3,4].map(i=>d<=5?(i<d?'•':'–'):(i<d-5?'–':'•')).join('');
+$('dig').addEventListener('input',e=>e.target.value=e.target.value.replace(/\D/g,''));
+$('send').addEventListener('click',async()=>{const me=++run,v=$('dig').value;$('led').className='';if(!v){$('code').textContent='Type a digit first';return}
+ for(const [i,d] of [...v].entries()){if(i)await wait(2500);if(me!=run)return;$('code').textContent=`${d}  ${mor(+d)}`;
+  for(const s of mor(+d)){$('led').className='on';await wait(s=='•'?250:750);if(me!=run)return;$('led').className='';await wait(125);if(me!=run)return}}});
+
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('rayyan.hassan@torontomu.ca');$('copy').textContent='Copied'}catch{$('copy').textContent='Select the address to copy it'}setTimeout(()=>$('copy').textContent='Copy email',2500)});
+}
+</script>
+</body>
+</html>
